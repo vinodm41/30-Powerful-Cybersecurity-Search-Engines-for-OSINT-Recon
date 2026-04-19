@@ -1,0 +1,92 @@
+30 Powerful Cybersecurity Search Engines for OSINT & Recon
+
+1. DeHashed – Find leaked emails, usernames & passwords
+   https://dehashed.com
+
+2. SecurityTrails – DNS history, domains & infrastructure data
+   https://securitytrails.com
+
+3. DorkSearch – Automates Google dorking queries
+   https://dorksearch.com
+
+4. ExploitDB – Public exploits & vulnerability database
+   https://exploit-db.com
+
+5. ZoomEye – Search internet-exposed devices & services
+   https://zoomeye.org
+
+6. Pulsedive – IOC lookup & threat intelligence data
+   https://pulsedive.com
+
+7. GrayHatWarfare – Find exposed public S3 buckets
+   https://buckets.grayhatwarfare.com
+
+8. PolySwarm – Scan files/URLs using crowdsourced engines
+   https://polyswarm.io
+
+9. FOFA – Asset discovery & internet-wide scanning
+   https://fofa.info
+
+10. LeakIX – Detect exposed services & data leaks
+    https://leakix.net
+	
+11. DNSDumpster – Map DNS records & visualize infrastructure
+    https://dnsdumpster.com
+
+12. FullHunt – Attack surface discovery & asset enumeration
+    https://fullhunt.io
+
+13. AlienVault OTX – Community-driven threat intelligence (IOCs)
+    https://otx.alienvault.com
+
+14. ONYPHE – Cyber threat intelligence & attack surface data
+    https://onyphe.io
+
+15. http://Grep.app – Search sensitive data across public Git repos
+    https://grep.app
+
+16. URLScan – Analyze websites, behavior & requests
+    https://urlscan.io
+
+17. Vulners – Search vulnerabilities, CVEs & exploits
+    https://vulners.com
+
+18. Wayback Machine – View historical versions of websites
+    https://archive.org/web/
+
+19. Shodan – Search internet-connected devices & services
+    https://shodan.io
+
+20. Netlas – Monitor and analyze exposed internet assets
+    https://netlas.io
+	
+	
+21. Censys – Search internet hosts, certificates & services
+    https://search.censys.io
+
+22. http://Hunter.io – Find email addresses linked to domains
+    https://hunter.io
+
+23. IntelX – Search leaks, darknet & historical data
+    https://intelx.io
+
+24. Criminal IP – Scan IPs for vulnerabilities & exposure
+    https://criminalip.io
+
+25. PublicWWW – Find websites by source code & keywords
+    https://publicwww.com
+
+26. BuiltWith – Analyze tech stack of any website
+    https://builtwith.com
+
+27. RiskIQ (PassiveTotal) – Threat intel & infrastructure analysis
+    https://community.riskiq.com
+
+28. BinaryEdge – Internet-wide scanning & asset discovery
+    https://binaryedge.io
+
+29. Searchcode – Search code snippets across repositories
+    https://searchcode.com
+
+30. http://PhoneBook.cz – Domain enumeration & subdomain discovery
+    https://phonebook.cz
